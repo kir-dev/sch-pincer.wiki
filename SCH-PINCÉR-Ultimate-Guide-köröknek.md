@@ -1,10 +1,8 @@
-SCH-PINCÉR Ultimate Guide köröknek
-===
 
 |Adat               |Érték                   |
 |:------------------|:-----------------------|
 |Utolsó módosítás   |2019.11.24.             |
-|Aktuális fejlesztő |Szabó Gergely (Schámán) |
+|Aktuális fejlesztő |Szabó Gergely (Schámán), Kir-dev |
 |Schpincér verzió   |1.1.9+                  |
 |Futó verziók       | [live](https://schpincer.sch.bme.hu/api/version) \| staging \| dev |
 

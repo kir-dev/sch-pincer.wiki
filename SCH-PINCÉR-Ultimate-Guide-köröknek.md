@@ -121,7 +121,7 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
 
 ``` json
 {
-    "type": "EXTRA_SELECT",          // Can be: EXTRA_SELECT (single choice), EXTRA_CHECKBOX (multiple choice), KB_SELECT, AB_SELECT, AB_KB_SELECT, AMERICANO_SELECT
+    "type": "EXTRA_SELECT",          // Can be: EXTRA_SELECT (single choice), EXTRA_CHECKBOX (multiple choice), KB_SELECT, AB_SELECT, AB_KB_SELECT, AMERICANO_SELECT, KB_CHECKBOX, AB_CHECKBOX, AB_KB_CHECKBOX, PIZZASCH_SELECT
     "name": "size",                  // Can be: size, sauce, contain, extra, potato, panzo, type, stbpanzo, cheese,
     "values": ["value1", "value2"],  // Value names
     "prices": [0, 200],              // Additional prices for each value

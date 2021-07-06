@@ -1,9 +1,9 @@
 
 |Adat               |Érték                   |
 |:------------------|:-----------------------|
-|Utolsó módosítás   |2019.11.24.             |
+|Utolsó módosítás   |2021.07.07.             |
 |Aktuális fejlesztő |Szabó Gergely (Schámán), Kir-dev |
-|Schpincér verzió   |1.2.15+                 |
+|Schpincér verzió   |1.3.16+                 |
 |Futó verziók       | [live](https://schpincer.sch.bme.hu/api/version) \| staging \| dev |
 
 # 1. Csatlakozás/Testreszabás

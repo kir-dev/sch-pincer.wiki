@@ -3,7 +3,7 @@
 |:------------------|:-----------------------|
 |Utolsó módosítás   |2021.07.07.             |
 |Aktuális fejlesztő |Szabó Gergely (Schámán), Kir-dev |
-|Schpincér verzió   |1.3.16+                 |
+|Schpincér verzió   |1.3.21+                 |
 |Futó verziók       | [live](https://schpincer.sch.bme.hu/api/version) \| staging \| dev |
 
 # 1. Csatlakozás/Testreszabás
@@ -121,7 +121,7 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
 
 ``` json
 {
-    "type": "EXTRA_SELECT",          // Can be: EXTRA_SELECT (single choice), EXTRA_CHECKBOX (multiple choice), KB_SELECT, AB_SELECT, AB_KB_SELECT, AMERICANO_SELECT, KB_CHECKBOX, AB_CHECKBOX, AB_KB_CHECKBOX, PIZZASCH_SELECT
+    "type": "EXTRA_SELECT",          // Can be: EXTRA_SELECT (single choice), EXTRA_CHECKBOX (multiple choice), KB_SELECT, AB_SELECT, AB_KB_SELECT, AMERICANO_SELECT, KB_CHECKBOX, AB_CHECKBOX, AB_KB_CHECKBOX, PIZZASCH_SELECT, DO_SELECT, DO_CHECKBOX
     "name": "size",                  // Can be: size, sauce, contain, extra, potato, panzo, type, stbpanzo, cheese, ab_extra, kb_extra, ab_kb_extra
     "values": ["value1", "value2"],  // Value names
     "prices": [0, 200],              // Additional prices for each value
@@ -129,7 +129,7 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
     "_display": "Display text",      // Display text in search menu (optional, default: values->join) {pieces} => db
     "_hide": true,                   // Hide from search menu (optional, default: false)
     "_comment" : "Lorem ipsum",      // Text below the input field (optional, default: empty string)
-    "_extra" : false                 // If true the item will be notified as 'extra'. (optional, default: false)
+    //"_extra" : false                 // If true the item will be notified as 'extra'. (optional, default: false) [Removed]
 }
 ```
 

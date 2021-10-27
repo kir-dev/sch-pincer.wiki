@@ -3,7 +3,7 @@
 |:------------------|:-----------------------|
 |Utolsó módosítás   |2021.07.07.             |
 |Aktuális fejlesztő |Szabó Gergely (Schámán), Kir-dev |
-|Schpincér verzió   |1.3.21+                 |
+|Schpincér verzió   |1.3.22+                 |
 |Futó verziók       | [live](https://schpincer.sch.bme.hu/api/version) \| staging \| dev |
 
 # 1. Csatlakozás/Testreszabás
@@ -122,7 +122,7 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
 ``` json
 {
     "type": "EXTRA_SELECT",          // Can be: EXTRA_SELECT (single choice), EXTRA_CHECKBOX (multiple choice), KB_SELECT, AB_SELECT, AB_KB_SELECT, AMERICANO_SELECT, KB_CHECKBOX, AB_CHECKBOX, AB_KB_CHECKBOX, PIZZASCH_SELECT, DO_SELECT, DO_CHECKBOX
-    "name": "size",                  // Can be: size, sauce, contain, extra, potato, panzo, type, stbpanzo, cheese, ab_extra, kb_extra, ab_kb_extra
+    "name": "size",                  // Can be: size, sauce, contain, extra, potato, panzo, type, stbpanzo, cheese, ab_extra, kb_extra, ab_kb_extra, dressing, fork, ingreds, ab_extra2, kb_extra2, ab_kb_extra2
     "values": ["value1", "value2"],  // Value names
     "prices": [0, 200],              // Additional prices for each value
     "aliases": ["v1", "v2"],         // Value name aliases for pdf export (only internal use)

@@ -289,3 +289,26 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
     }
 ]
 ```
+
+# 6. Kitchen-view menü (beta)
+
+Ez egy olyan felület ahol lehetőség van a nyitás valós idejű kezelésére. A bal felső sarokban állítható, hogy automatikusan frissüljenek-e a menük.
+
+## 6.1 Kézi rendelés
+
+- A nyitáshoz van lehetőség a rendelési időszak lezárta után is termékeket hozzáadni, akár betelt idősávokra is ebben a menüben. (Csak körtagoknak elérhető a menü nyilvánvalóan.)
+- Lehet már regisztrált és még nem regisztrált emberhez is hozzáadni a megrendelést. Ha regisztrálthoz rendeled, akkor a profil menüben ő is látni fogja. A színes belépős kedvezményeket csak akkor tudja a rendszer figyelembe venni ha össze van kapcsolva regisztrált taggal. 
+- Az összekapcsolás segítése érdekében névre és szobaszámra is lehet keresni.
+- A kiválasztás után a már megszokott rendelő rendszeren lehet véglegesíteni a termék beállításait.
+- Az, hogy ki adta hozzá a rendelést belekerül a megjegyzésbe.
+
+## 6.2 Konyha, kiadás és szállítás
+
+- Ezekben a menükben a termékek státuszát lehet frissíteni. A státusz látszik a felhasználóknak is. (Hamarosan push notificationöket is tervezünk bevezetni)
+- Van lehetőség megjegyzést fűzni a termékekhez. Ezt csak a kör tagjai látják. Ide lehet írni, ha például közben lejött szólni, hogy ezt vagy azt máshogy akarja.
+- Ha a kiszállítva is ki van pipálva, akkor a felhasználó értékelheti a rendelést. Az értékelést a kör tagjai tekinthetik meg.
+
+## 6.3 Statisztika
+
+- Itt valós időben látható, hogy melyik idősáv rendelései hogy állnak.
+

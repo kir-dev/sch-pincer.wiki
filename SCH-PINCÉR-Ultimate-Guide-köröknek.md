@@ -212,81 +212,107 @@ Ha nem világos, keresd meg az aktuális fejlesztőt nyugodtan.
 ##### 5.2.2.2 Dzsájrosz példa:
 ```json
 [
-    {
-        "type":"EXTRA_CHECKBOX",
-        "name":"onion",
-        "_hide":true,
-        "values":[
-            "Lilahagyma",
-            "Pirított hagyma"
-        ],
-        "prices":[
-            0,
-            0
-        ],
-        "aliases":[
-            "LH",
-            "PH"
-        ]
-    },
-    {
-        "type":"EXTRA_CHECKBOX",
-        "name":"sauce",
-        "_hide":true,
-        "values":[
-            "Sima",
-            "Foghagymás",
-            "Csípős"
-        ],
-        "prices":[
-            0,
-            0,
-            0
-        ],
-        "aliases":[
-            "SIMA",
-            "FH",
-            "CSÍP"
-        ]
-    },
-    {
-        "type":"EXTRA_SELECT",
-        "name":"cheese",
-        "_hide":true,
-        "values":[
-            "Nem kérek",
-            "Extra sajt",
-            "Dupla sajt"
-        ],
-        "prices":[
-            0,
-            100,
-            200
-        ],
-        "aliases":[
-            "NE",
-            "EXTRA x1",
-            "Extra x2"
-        ]
-    },
-    {
-        "type":"EXTRA_CHECKBOX",
-        "name":"extra",
-        "_hide":true,
-        "values":[
-            "Extra hús",
-            "Extra csípős"
-        ],
-        "prices":[
-            200,
-            50
-        ],
-        "aliases":[
-            "HÚS",
-            "CSÍP"
-        ],
-        "_comment":"Extra csípős: mindenféle különleges esszenciát bevetve egyenesen a pokolból"
-    }
+  {
+    "type": "EXTRA_CHECKBOX",
+    "name": "onion",
+    "_hide": true,
+    "values": [
+      "Lilahagyma",
+      "Pirított hagyma"
+    ],
+    "prices": [
+      0,
+      0
+    ],
+    "aliases": [
+      "LH",
+      "PH"
+    ]
+  },
+  {
+    "type": "EXTRA_CHECKBOX",
+    "name": "sauce",
+    "_hide": true,
+    "values": [
+      "Sima",
+      "Fokhagymás",
+      "Csípős",
+      "Ezersziget"
+    ],
+    "prices": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "aliases": [
+      "S",
+      "F",
+      "CS",
+      "EZ"
+    ]
+  },
+  {
+    "type": "EXTRA_SELECT",
+    "name": "cheese",
+    "_hide": true,
+    "values": [
+      "Nem kérek",
+      "Normál sajt",
+      "Dupla sajt"
+    ],
+    "prices": [
+      0,
+      100,
+      200
+    ],
+    "aliases": [
+      "NE",
+      "x1",
+      "x2"
+    ]
+  },
+  {
+    "type": "EXTRA_CHECKBOX",
+    "name": "extra",
+    "_hide": true,
+    "values": [
+      "Extra hús",
+      "Extra csípős"
+    ],
+    "prices": [
+      200,
+      50
+    ],
+    "aliases": [
+      "+HÚS",
+      "+CSÍP"
+    ],
+    "_comment": "Extra csípős: mindenféle különleges esszenciát bevetve egyenesen a pokolból"
+  },
+  {
+    "type": "ITEM_COUNT",
+    "name": "count",
+    "min": 1,
+    "max": 5,
+    "values": [],
+    "_hide": true
+  },
+  {
+    "type": "EXTRA_CHECKBOX",
+    "name": "fork",
+    "_hide": true,
+    "values": [
+      "Villa"
+    ],
+    "prices": [
+      20
+    ],
+    "aliases": [
+      "V"
+    ],
+    "_comment": "Védjük a bálnákat és fókákat. Ha van villád, ne kérj műanyagot."
+  }
 ]
 ```
 
